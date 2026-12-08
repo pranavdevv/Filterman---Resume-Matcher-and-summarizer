@@ -1,0 +1,16 @@
+Job Title: Data Scientist
+Location: Hyderabad / Remote
+
+About the Role:
+We are hiring a Data Scientist to design predictive models, analyze large operational datasets, and deploy production machine learning pipelines that drive business decisions.
+
+Required:
+- 2+ years of hands-on experience in data science or machine learning roles
+- B.E. / B.Tech / M.Tech / M.Sc in Computer Science, Data Science, Statistics, or related quantitative field
+- Strong proficiency in Python, SQL, Pandas, and scikit-learn
+- Solid background in Machine Learning, Feature Engineering, and Statistics
+
+Nice to have:
+- Experience with Deep Learning, NLP, TensorFlow, or PyTorch
+- Familiarity with Docker, AWS, and Git
+- Data visualization using Matplotlib or Power BI

@@ -1,0 +1,34 @@
+Aarav Sharma
+Bengaluru, India | aarav.sharma@example.com | +91 98765 43210 | linkedin.com/in/aaravsharma
+
+SUMMARY
+Computer Science graduate with hands-on internship experience in AWS cloud engineering, Java and Python backend services, Docker containerization, and applied NLP. Passionate about building reliable cloud-native and AI-enabled applications.
+
+EDUCATION
+B.E. in Computer Science and Engineering, RV College of Engineering, 2025
+CGPA: 8.9/10
+
+EXPERIENCE
+Cloud & Software Engineering Intern — SkyScale Cloud Solutions
+Jun 2024 – May 2025
+- Deployed and monitored microservices on AWS (EC2, S3, AWS Lambda) using Docker and Linux.
+- Automated infrastructure provisioning with Terraform and Kubernetes, and maintained CI/CD pipelines in Git.
+- Developed REST APIs in Java and Python following OOP principles to serve NLP inference endpoints.
+- Built an operations monitoring dashboard using HTML, CSS, JavaScript, and SQL.
+
+PROJECTS
+Intelligent Support Ticket Triage (NLP & Machine Learning)
+- Designed an NLP pipeline in Python using scikit-learn and spaCy to classify incoming support tickets and extract key entities.
+- Packaged the service in Docker and deployed it as a Serverless workload on AWS.
+
+Object-Oriented Campus Placement Portal
+- Built a web application using Java, OOP design principles, SQL, HTML, CSS, and JavaScript to manage student interviews and recruiter shortlists.
+
+SKILLS
+Languages: Python, Java, JavaScript, HTML, CSS, SQL
+Cloud & DevOps: AWS, Docker, Linux, Kubernetes, Terraform, CI/CD, Serverless
+AI & Engineering: Machine Learning, NLP, scikit-learn, REST APIs, OOP, Git
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner
+- Certified Kubernetes Application Developer (Prep)

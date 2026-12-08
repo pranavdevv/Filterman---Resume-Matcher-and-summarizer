@@ -1,0 +1,22 @@
+Rohan Kulkarni
+rohan.kulkarni@example.com | +91 97654 32109 | Nashik, India
+
+OBJECTIVE
+Mechanical design engineer seeking challenging roles in product design, CAD drafting, and manufacturing quality optimization.
+
+EDUCATION
+B.E. in Mechanical Engineering, Pune Institute of Engineering, 2023
+
+EXPERIENCE
+Mechanical Design Engineer — TorqueWorks Manufacturing
+Jul 2023 – Jul 2025
+- Created 3D assemblies, sheet-metal drawings, and tolerance stack-up analyses using AutoCAD and SolidWorks.
+- Coordinated with shop-floor CNC machining teams to reduce component fabrication defects by 15%.
+- Maintained bill of materials, inspection checklists, and production schedules in Excel.
+
+PROJECTS
+Automated Conveyor Bracket Redesign
+- Redesigned structural mounting brackets in SolidWorks to cut material weight by 12% while meeting load standards.
+
+SKILLS
+AutoCAD, SolidWorks, Excel, CAD Drafting, Tolerance Analysis, Manufacturing Processes, Teamwork, Communication

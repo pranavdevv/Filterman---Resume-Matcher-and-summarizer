@@ -1,0 +1,22 @@
+VIKRAM PATEL
+Email: vikram.patel.dev@example.org | Mobile: +91-91234-56789
+Pune, Maharashtra
+
+About me: Software developer focused on object-oriented backend systems, Amazon Web Services cloud deployments, dynamic web interfaces, and predictive analytics.
+
+Tech stack & tools I use daily:
+Java, Python, Object-Oriented Programming, HTML5, CSS3, JS, ECMAScript, Amazon Web Services, containers, Ubuntu, SQL, Git, RESTful APIs, Data Structures
+
+Work history:
+Cloud Developer Intern @ NexaCloud Tech (Jan 2025 - Oct 2025)
+- Built predictive models in Python to forecast compute usage and flag anomalous service logs.
+- Packaged backend APIs into containers and deployed services onto Amazon Web Services instances running Ubuntu.
+- Developed modular backend utilities using Java and Object-Oriented Programming patterns.
+- Created responsive front-end components with HTML5, CSS3, and ECMAScript.
+
+Academic projects:
+Customer Feedback Classifier: Trained text classification and sentiment parsing models to route product feedback automatically.
+Web Task Tracker: Interactive single-page app built using JS, HTML, CSS, and RESTful APIs.
+
+Academics:
+B.Tech in Information Technology — MIT World Peace University, Graduated 2025

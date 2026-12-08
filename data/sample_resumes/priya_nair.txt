@@ -1,0 +1,24 @@
+Priya Nair
+priya.nair@example.com | +91 99887 76655 | Chennai, India
+
+SUMMARY
+Software engineer with 1 year of experience building Java and Python web applications alongside foundational machine learning workflows.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy, 2024
+
+EXPERIENCE
+Junior Software Engineer — FinPulse Systems
+Jul 2024 – Jul 2025
+- Developed backend microservices in Java and Spring Boot following OOP best practices.
+- Built responsive user interfaces using HTML, CSS, JavaScript, and React.
+- Implemented Python scripts for data preprocessing, anomaly detection, and Machine Learning experiments.
+- Managed relational schemas and analytical queries in MySQL and SQL, and maintained codebases with Git.
+
+PROJECTS
+Loan Default Risk Predictor
+- Built a Machine Learning classification pipeline in Python and scikit-learn to score applicant credit risk.
+- Exposed predictions via REST APIs consumed by an HTML, CSS, and JavaScript web dashboard.
+
+SKILLS
+Java, Python, OOP, JavaScript, HTML, CSS, Spring Boot, React, SQL, MySQL, Machine Learning, scikit-learn, REST APIs, Git

@@ -1,0 +1,22 @@
+Karthik Reddy
+Hyderabad, India | karthik.reddy@example.com | +91 90123 45678
+
+SUMMARY
+Machine Learning and Data Science practitioner with 1 year of industry experience building NLP, deep learning, and statistical modeling solutions in Python.
+
+EDUCATION
+B.Tech in Artificial Intelligence and Data Science, IIIT Hyderabad, 2024
+
+EXPERIENCE
+Junior Data Scientist — InsightMetric Analytics
+Jun 2024 – Jun 2025
+- Built end-to-end Machine Learning and NLP models in Python using Pandas, scikit-learn, TensorFlow, and spaCy.
+- Wrote complex SQL queries for feature extraction from enterprise data warehouses.
+- Developed automated evaluation pipelines and tracked experiments using Git and Docker.
+
+PROJECTS
+News Topic & Sentiment Analyzer
+- Fine-tuned Deep Learning text classifiers in PyTorch and NLP tokenizers to categorize regional news articles.
+
+SKILLS
+Python, Machine Learning, Deep Learning, NLP, Pandas, NumPy, scikit-learn, TensorFlow, PyTorch, SQL, Git, Docker, Statistics

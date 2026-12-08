@@ -1,0 +1,22 @@
+Ananya Das
+ananya.das@example.com | +1 (415) 555-0192 | Kolkata, India
+
+PROFILE
+Full-stack MERN developer passionate about building clean, fast, and responsive consumer web applications.
+
+EDUCATION
+B.E. in Information Technology, Jadavpur University, 2024
+
+WORK EXPERIENCE
+Full-Stack Developer — PixelCraft Web Studio
+Aug 2024 – Aug 2025
+- Built end-to-end web features using MongoDB, Express.js, React, and Node.js.
+- Designed pixel-accurate user interfaces using HTML, CSS, Tailwind CSS, and JavaScript.
+- Created secure REST APIs with JWT authentication and collaborated using Git and Agile sprints.
+
+PROJECTS
+Real-Time Collaborative Notes App
+- Built a browser-based note sharing app with React, Node.js, WebSockets, and MongoDB.
+
+TECHNICAL SKILLS
+JavaScript, TypeScript, HTML, CSS, React, Node.js, Express.js, MongoDB, Tailwind CSS, REST APIs, Git, Agile

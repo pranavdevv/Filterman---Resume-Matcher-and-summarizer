@@ -1,0 +1,18 @@
+Job Title: Associate AWS Cloud & AI Developer (Fresher)
+Location: Bengaluru / Hybrid
+
+About the Role:
+We are looking for an enthusiastic fresher software engineer to join our cloud and AI platform team. You will build scalable cloud-native microservices on AWS, automate containerized deployments with Docker on Linux, develop modern web interfaces, and apply machine learning and NLP techniques to power intelligent developer workflows.
+
+Required:
+- 0-1 years of experience (internships and academic projects count)
+- B.E. / B.Tech in Computer Science, Information Technology, or related field
+- Strong programming fundamentals in Python, Java, and OOP
+- Frontend web skills including HTML, CSS, and JavaScript
+- Hands-on familiarity with AWS, Docker, and Linux
+- Foundational knowledge of Machine Learning and NLP concepts
+
+Nice to have:
+- Exposure to Kubernetes, Terraform, CI/CD, or Serverless
+- Working knowledge of SQL and Git
+- Experience building REST APIs
